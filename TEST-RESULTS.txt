@@ -1,0 +1,7 @@
+PASS Capture and verify
+PASS Locked save leaves no published or partial snapshot
+PASS Cancelled capture leaves no published or partial snapshot
+PASS Corrupted payload leaves live save intact
+PASS Malicious archive paths are refused
+PASS Unavailable safety destination leaves live save intact
+PASS Restore preserves original and publishes verified safety archive
