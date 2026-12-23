@@ -1,0 +1,12 @@
+name: Snapshot engine tests
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+      - run: dotnet build GameSaveVault.Core/GameSaveVault.Core.csproj
+      - run: dotnet run --project GameSaveVault.QA/GameSaveVault.QA.csproj
